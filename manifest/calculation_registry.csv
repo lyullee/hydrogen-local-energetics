@@ -1,0 +1,18 @@
+﻿calculation_id,environment,host_output,host_h_output,h2_output,host_record,host_h_record,h2_record,reported_Esol_eV,status_note
+Fe_fcc,pure Fe,sungdae/test_Fe_host.out,sungdae/hostH_Fe.out,sungdae/h2_cr.out,last,last,last,+0.1465,converged reference
+Cr1,one Cr first neighbor,sungdae/host_Cr_p10.out,sungdae/hostH_Cr_a1.out,sungdae/h2_cr.out,last,last,last,+0.0740,converged
+Cr2_cis,two Cr cis,sungdae/host_Cr_n2_cis.out,sungdae/hostH_Cr_n2_cis.out,sungdae/h2_cr.out,last,last,last,+0.0210,converged
+Cr2_trans,two Cr trans,pc1/host_Cr_n2_trans_tr.out,sungdae/hostH_Cr_n2_trans.out,sungdae/h2_cr.out,locked lowest-force,locked lowest-force,last,+0.0450,force-minimum pair; not JOB DONE
+Cr3_fac,three Cr fac,sungdae/host_Cr_n3_fac.out,sungdae/hostH_Cr_n3_fac.out,sungdae/h2_cr.out,last,last,last,-0.0430,converged
+Ni1_a1,one Ni; H configuration a1,pc1/host_Ni_vcr.out,pc1/hostH_Ni_a1.out,pc1/h2_afmd.out,last,last,last,+0.1033,included in Ni1 range
+Ni1_a2,one Ni; H configuration a2,pc1/host_Ni_vcr.out,pc1/hostH_Ni_a2.out,pc1/h2_afmd.out,last,last,last,+0.1113,included in Ni1 range
+Ni1_a3,one Ni; H configuration a3,pc1/host_Ni_vcr.out,pc1/hostH_Ni_a3.out,pc1/h2_afmd.out,last,last,last,+0.1420,included in Ni1 range
+Ni1_vcr,one Ni; original H configuration,pc1/host_Ni_vcr.out,pc1/hostH_Ni.out,pc1/h2_afmd.out,last,last,last,+0.1561,included in Ni1 range
+Ni2_cis,two Ni cis,nurion/Ni/host_Ni_n2_cis.out,nurion/Ni/hostH_Ni_n2_cis.out,nurion/h2_check/h2_kisti.out,last,last,last,+0.0730,converged
+Ni2_trans,two Ni trans,nurion/Ni/host_Ni_n2_trans.out,nurion/Ni/hostH_Ni_n2_trans.out,nurion/h2_check/h2_kisti.out,last,last,last,+0.1180,force-minimum / incomplete job
+Ni3_fac,three Ni fac,nurion/Ni/host_Ni_n3_fac.out,nurion/Ni/hostH_Ni_n3_fac.out,nurion/h2_check/h2_kisti.out,last,last,last,+0.1120,host converged; host+H incomplete job
+Ni3_mer,three Ni mer,nurion/Ni/host_Ni_n3_mer.out,nurion/Ni/hostH_Ni_n3_mer.out,nurion/h2_check/h2_kisti.out,last,last,last,+0.1000,force-minimum / incomplete job
+Mo1_apical,one Mo; apical,pc1/host_Mo_vcr.out,pc1/hostH_Mo_Ha1.out,pc1/h2_afmd.out,last,last,last,+0.008,converged
+Mo1_far,one Mo; distant,pc1/host_Mo_vcr.out,pc1/hostH_Mo_far.out,pc1/h2_afmd.out,last,last,last,+0.186,lowest-force sampled structure
+Mo1_in_plane,one Mo; in-plane,pc1/host_Mo_vcr.out,pc1/hostH_Mo_Hi1.out,pc1/h2_afmd.out,last,energy record 10 (-10347.47299619 Ry),last,+0.190,intentional step selection; do not use file-final energy
+Fe_bcc,pure bcc Fe tetrahedral H,pc1/host_bccFe.out,pc1/hostH_bccFe_tetra.out,pc1/h2_afmd.out,last,last,last,+0.242,ferromagnetic 54-atom reference

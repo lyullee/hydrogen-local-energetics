@@ -1,0 +1,16 @@
+Recorded calculation environment
+===============================
+Python 3.11
+PyTorch 2.5.1+cu121
+ASE 3.29.0
+e3nn 0.4.4
+Quantum ESPRESSO 7.4.0 / 7.4.1
+
+External model artifacts
+========================
+MACE-OMat-0 medium: SHA-256 d4b14be9afa294eebdbe31a0280b26a0fa29715771e978cbfd3ca24e0d90307a
+CHGNet 0.3.0 MPtrj: SHA-256 d14ab7c0f093efe64b60a7bcd540bca10e74fb7f46c86108a079af60524659d1
+
+Provenance note
+===============
+The exact installed mace-torch and chgnet package release numbers were not captured in the historical calculation logs. The immutable model files, their hashes, the surrounding Python/PyTorch/ASE/e3nn environment and all numerical outputs are fixed here. This limits exact rerunning of force evaluations from a bare environment, but does not affect reproduction of the archived analysis tables or manuscript figures.

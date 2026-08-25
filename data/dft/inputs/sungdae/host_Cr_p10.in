@@ -1,0 +1,78 @@
+&control
+    calculation = 'vc-relax'
+    prefix      = 'host_Cr_vcr'
+    outdir      = './tmp_Cr_p10'
+    pseudo_dir  = './pseudo'
+    verbosity   = 'high'
+    nstep       = 100
+    forc_conv_thr = 1.0d-3
+/
+&system
+    ibrav       = 6
+    celldm(1)   = 13.077
+    celldm(3)   = 1.0809
+    nat         = 32
+    ntyp        = 3
+    ecutwfc     = 60
+    ecutrho     = 480
+    occupations = 'smearing'
+    smearing    = 'mv'
+    degauss     = 0.0075
+    nspin       = 2
+    starting_magnetization(1) =  2.0
+    starting_magnetization(2) = -2.0
+    starting_magnetization(3) =  1.0
+/
+&electrons
+    conv_thr        = 1.0d-7
+    mixing_beta     = 0.1
+    mixing_mode     = 'local-TF'
+    startingwfc = 'atomic'
+    electron_maxstep = 200
+/
+&ions
+    ion_dynamics = 'bfgs'
+/
+&cell
+    cell_dynamics  = 'bfgs'
+    press_conv_thr = 1.0
+/
+ATOMIC_SPECIES
+ Fe1  55.845  Fe.pbe-spn-kjpaw_psl.0.2.1.UPF
+ Fe2  55.845  Fe.pbe-spn-kjpaw_psl.0.2.1.UPF
+ Cr   51.996  cr_pbe_v1.5.uspp.F.UPF
+ATOMIC_POSITIONS (crystal)
+ Fe1  0.000000  0.000000  0.000000
+ Fe1  0.250000  0.250000  0.000000
+ Fe1  0.250000  0.000000  0.250000
+ Fe1  0.000000  0.250000  0.250000
+ Fe1  0.000000  0.500000  0.000000
+ Fe1  0.250000  0.750000  0.000000
+ Fe1  0.250000  0.500000  0.250000
+ Fe1  0.000000  0.750000  0.250000
+ Fe1  0.500000  0.000000  0.000000
+ Fe1  0.750000  0.250000  0.000000
+ Fe1  0.750000  0.000000  0.250000
+ Fe1  0.500000  0.250000  0.250000
+ Fe1  0.500000  0.500000  0.000000
+ Fe1  0.750000  0.750000  0.000000
+ Fe1  0.750000  0.500000  0.250000
+ Fe1  0.500000  0.750000  0.250000
+ Fe2  0.000000  0.000000  0.500000
+ Fe2  0.250000  0.250000  0.500000
+ Cr   0.250000  0.000000  0.750000
+ Fe2  0.000000  0.250000  0.750000
+ Fe2  0.000000  0.500000  0.500000
+ Fe2  0.250000  0.750000  0.500000
+ Fe2  0.250000  0.500000  0.750000
+ Fe2  0.000000  0.750000  0.750000
+ Fe2  0.500000  0.000000  0.500000
+ Fe2  0.750000  0.250000  0.500000
+ Fe2  0.750000  0.000000  0.750000
+ Fe2  0.500000  0.250000  0.750000
+ Fe2  0.500000  0.500000  0.500000
+ Fe2  0.750000  0.750000  0.500000
+ Fe2  0.750000  0.500000  0.750000
+ Fe2  0.500000  0.750000  0.750000
+K_POINTS (automatic)
+ 6 6 6 0 0 0

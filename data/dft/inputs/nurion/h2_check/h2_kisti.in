@@ -1,0 +1,37 @@
+&control
+    calculation = 'relax'
+    prefix      = 'h2_kisti'
+    outdir      = './tmp_h2_kisti'
+    pseudo_dir  = './pseudo'
+    verbosity   = 'high'
+    nstep       = 100
+    forc_conv_thr = 1.0d-3
+/
+&system
+    ibrav       = 1
+    celldm(1)   = 18.897
+    nat         = 2
+    ntyp        = 1
+    ecutwfc     = 60
+    ecutrho     = 480
+    occupations = 'smearing'
+    smearing    = 'mv'
+    degauss     = 0.0075
+    nspin       = 2
+    starting_magnetization(1) = 0.0
+/
+&electrons
+    conv_thr        = 1.0d-7
+    mixing_beta     = 0.1
+    mixing_mode     = 'local-TF'
+    electron_maxstep = 200
+/
+&ions
+    ion_dynamics = 'bfgs'
+/
+ATOMIC_SPECIES
+ H  1.008  H.pbe-rrkjus_psl.1.0.0.UPF
+ATOMIC_POSITIONS (crystal)
+ H  0.264583  0.264583  0.264583
+ H  0.304167  0.264583  0.264583
+K_POINTS gamma

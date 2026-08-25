@@ -1,0 +1,6 @@
+element,filename,upstream_project,upstream_url,size_bytes,sha256,redistributed,license_note
+Fe,Fe.pbe-spn-kjpaw_psl.0.2.1.UPF,PSLibrary,https://pseudopotentials.quantum-espresso.org/legacy_tables/ps-library/fe,1935534,2317a0d3b136c09b6263e1ba328b505fb1ebf33bb4b28dc3df9e39af3184ef19,yes,GPL-2.0-or-later; current same-name web file is byte-different so archived hash controls
+H,H.pbe-rrkjus_psl.1.0.0.UPF,PSLibrary,https://pseudopotentials.quantum-espresso.org/legacy_tables/ps-library/h,227296,27f8a7e87851d59a2698237d6ab4578d62950640f4f175781b015a0ce731f962,yes,GPL-2.0-or-later; current same-name web file is byte-different so archived hash controls
+Cr,cr_pbe_v1.5.uspp.F.UPF,GBRV,https://www.physics.rutgers.edu/gbrv/cr_pbe_v1.5.uspp.F.UPF,584698,c7449bbfea358d76832cf2f7b43dc89101ead6891806773121bfaa93a140f6de,yes,GNU General Public License per upstream site
+Ni,ni_pbe_v1.4.uspp.F.UPF,GBRV,https://www.physics.rutgers.edu/gbrv/ni_pbe_v1.4.uspp.F.UPF,612014,f76b86ce60cde3d83dfcc8df79ba05478db573d158289f1b226919442d977d25,yes,GNU General Public License per upstream site
+Mo,Mo_pbe_v1.uspp.F.UPF,GBRV,https://www.physics.rutgers.edu/gbrv/mo_pbe_v1.uspp.F.UPF,620333,a9655d29e33509aa90c2f7c46707ffa5ecf91ab5f040393033702a7da7d72782,yes,GNU General Public License per upstream site

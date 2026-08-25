@@ -1,0 +1,3 @@
+﻿Timestamp,Lattice,Comp,Site,N_images,Rep,Natom,E_i_eV,E_f_eV,d_hop_Ang,E_barrier_fwd_eV,E_barrier_rev_eV,i_saddle,Converged,elapsed_s
+2026-07-06T23:57:22,fcc,pureFe,octa->octa,5,4,257,-2140.0325,-2140.0325,2.4638,0.2439,0.2439,2,True,35.1
+2026-07-06T23:57:35,bcc,pureFe,tetra->tetra,5,4,129,-1073.1274,-1073.1274,1.0072,0.03,0.03,2,True,9.1
