@@ -1,6 +1,7 @@
 # Data and code for local hydrogen energetics and lattice-controlled mobility
 
 Version 1.0.0 (25 August 2026)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22090127.svg)](https://doi.org/10.5281/zenodo.22090127)
 
 Creator: Ugwiyeon Lee, Korea Gas Safety Corporation (`lyullee@kgs.or.kr`)
 
