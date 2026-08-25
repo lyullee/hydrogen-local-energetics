@@ -7,5 +7,5 @@
   "license": "cc-by-4.0",
   "creators": [{"name": "Lee, Ugwiyeon", "affiliation": "Korea Gas Safety Corporation"}],
   "keywords": ["hydrogen", "density functional theory", "molecular dynamics", "machine-learning interatomic potential", "high-entropy alloy"],
-  "notes": "Original code is MIT-licensed; original data are CC BY 4.0; included pseudopotentials retain their upstream GNU licences. External MACE-OMat-0 and CHGNet weights are identified by immutable URL and SHA-256 hash but are not redistributed. Funding: Korea Institute of Energy Technology Evaluation and Planning (KETEP), funded by the Korea government (Ministry of Climate, Energy and Environment), grant RS-2026-25533207."
+  "notes": "Original code is MIT-licensed; original data are CC BY 4.0; included pseudopotentials retain their upstream GNU licences. External MACE-OMat-0 and CHGNet weights are identified by immutable URL and SHA-256 hash but are not redistributed. Funding: Korea Institute of Energy Technology Evaluation and Planning (KETEP), funded by the Korea government (Ministry of Climate, Energy and Environment), grant RS-2024-00437207. The funder had no role in study design, data collection, analysis or interpretation, manuscript preparation, or the decision to submit the article."
 }
