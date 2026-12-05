@@ -7,6 +7,15 @@ Creator: Ugwiyeon Lee, Korea Gas Safety Corporation (`lyullee@kgs.or.kr`)
 
 This archive supports the associated International Journal of Hydrogen Energy manuscript. It contains the curated DFT inputs and outputs, archived MACE-OMat-0 and CHGNet result arrays, analysis tables, figure-generation code, and the exact pseudopotential files used in the DFT calculations.
 
+<!-- readme-navigation:start -->
+**On this page**
+
+- **Scope** · [Contents](#contents) · [Models](#models)
+- **Getting started** · [Reproduce the figures](#reproduce-the-figures)
+- **Evidence and limitations** · [Important provenance rule](#important-provenance-rule) · [Known limitation](#known-limitation)
+- **License and citation** · [Licensing](#licensing)
+<!-- readme-navigation:end -->
+
 ## Contents
 
 - `data/dft/`: 32 Quantum ESPRESSO input/output pairs and calculation registry.
